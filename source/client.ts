@@ -1,4 +1,4 @@
-import { Client } from 'discord.js'
+import { AttachmentBuilder, Client } from 'discord.js'
 import { getAllConfigurations } from './database'
 import { fetchServers, ServerSearchItem } from './api';
 import { log } from './logger';
@@ -71,4 +71,10 @@ const updateInterval = setInterval(async() => {
 }, 30_000)
 
 const delay = (s: number) => new Promise(res => setTimeout(res, s * 1000))
+
+client.on('messageCreate', message => {
+    if (message.content.trim() === '$servers') {
+        message.reply("https://static2.klipy.com/ii/a8ada81afc59159ea5c8927feffa2e31/fe/3e/km0AUNJRv5AxqtIkWos.gif")
+    }
+})
 client.login(process.env.DISCORD_TOKEN)
