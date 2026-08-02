@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+        "sourceMap": true,
+        "declaration": true,
+        "declarationMap": true,
+
+        "rootDir": "source",
+        "outDir": "out",
+
+        "target": "ESNext",
+        "lib": ["ESNext.Temporal"],
+        "types": ["@types/node"]
+    },
+    "exclude": [
+        "node_modules",
+        "tests"
+    ]
+}

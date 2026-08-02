@@ -1,0 +1,25 @@
+{
+  "name": "Secretary",
+  "version": "0.0.1",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "chalk": "^6.0.0",
+    "discord.js": "^14.27.0",
+    "lmdb": "^3.5.6",
+    "peberminta": "^0.10.0",
+    "undici": "^8.9.0"
+  },
+  "allowBuilds": {
+    "lmdb": true,
+    "msgpackr-extract": true
+  }
+}
